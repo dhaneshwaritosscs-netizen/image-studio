@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TOAI Studio Image</title>
+  <style>
+    /* सरल, responsive centered layout */
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: #fff;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .frame {
+      max-width: 1000px; /* adjust as needed */
+      width: 100%;
+    }
+    img.header-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+    .caption {
+      margin-top: 12px;
+      color: #444;
+      font-size: 14px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <!-- अगर आपने image अलग folder (जैसे images/) में रखा तो path बदलें: images/header.png -->
+    <img class="header-image" src="header.png" alt="TOAI studio header" />
+    <div class="caption">Hosted on GitHub Pages</div>
+  </div>
+</body>
+</html>
